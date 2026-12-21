@@ -1,13 +1,21 @@
 [gd_scene format=3 uid="uid://ba81w36kui1qr"]
 
 [ext_resource type="PackedScene" uid="uid://cidqctnrkgryy" path="res://board.tscn" id="1_0wu4t"]
+[ext_resource type="Script" uid="uid://cyy1lbpm5ole" path="res://host.gd" id="1_c0r1x"]
+[ext_resource type="PackedScene" uid="uid://bibckbx4gme0d" path="res://game.tscn" id="3_p3hcb"]
 
 [node name="Host" type="Control" unique_id=11440776]
 layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_c0r1x")
 
 [node name="Board" parent="." unique_id=880691997 instance=ExtResource("1_0wu4t")]
 
 [node name="FileDialog" type="FileDialog" parent="." unique_id=81145200]
+
+[node name="Game" parent="." unique_id=989563628 instance=ExtResource("3_p3hcb")]
+layout_mode = 1
