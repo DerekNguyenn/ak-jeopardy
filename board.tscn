@@ -7,6 +7,7 @@ oversampling_override = 1.0
 title = "Jeopardy Demo"
 size = Vector2i(1920, 1080)
 content_scale_size = Vector2i(1920, 1080)
+content_scale_mode = 1
 content_scale_aspect = 1
 script = ExtResource("1_p0ybc")
 
