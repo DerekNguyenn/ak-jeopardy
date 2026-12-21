@@ -16,14 +16,17 @@ layout_mode = 2
 [node name="CurrentClue" type="VBoxContainer" parent="." unique_id=1014770784]
 layout_mode = 2
 
-[node name="AnswerLabel" type="Label" parent="CurrentClue" unique_id=1594054766]
+[node name="QuestionLabel" type="Label" parent="CurrentClue" unique_id=7479421]
 layout_mode = 2
 
-[node name="QuestionLabel" type="Label" parent="CurrentClue" unique_id=7479421]
+[node name="AnswerLabel" type="Label" parent="CurrentClue" unique_id=1594054766]
 layout_mode = 2
 
 [node name="BackButton" type="Button" parent="CurrentClue" unique_id=1564872380]
 layout_mode = 2
 
 [node name="Scoreboard" type="VBoxContainer" parent="." unique_id=150612490]
+layout_mode = 2
+
+[node name="BoardPreview" type="TextureRect" parent="Scoreboard"]
 layout_mode = 2

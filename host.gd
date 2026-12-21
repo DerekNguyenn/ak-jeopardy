@@ -9,6 +9,7 @@ var data: Dictionary = {}
 func _ready() -> void:
 	game.clue_selected.connect(_on_clue_selected)
 	game.back_pressed.connect(board.show_grid)
+	game.set_board_texture(board.get_texture()) # live view of the board window
 	file_dialog.file_mode = FileDialog.FILE_MODE_OPEN_FILE
 	file_dialog.access = FileDialog.ACCESS_FILESYSTEM
 	file_dialog.filters = PackedStringArray(["*.json ; Question files"])
