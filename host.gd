@@ -2,10 +2,13 @@ extends Control
 
 @onready var board: Window = $Board
 @onready var file_dialog: FileDialog = $FileDialog
+@onready var game: HBoxContainer = $Game
 
 var data: Dictionary = {}
 
 func _ready() -> void:
+	game.clue_selected.connect(_on_clue_selected)
+	game.back_pressed.connect(board.show_grid)
 	file_dialog.file_mode = FileDialog.FILE_MODE_OPEN_FILE
 	file_dialog.access = FileDialog.ACCESS_FILESYSTEM
 	file_dialog.filters = PackedStringArray(["*.json ; Question files"])
@@ -20,3 +23,8 @@ func _on_file_selected(path: String) -> void:
 		return
 	data = parsed
 	board.build(data)
+	game.build(data)
+
+func _on_clue_selected(category: int, row: int) -> void:
+	board.show_clue(data["categories"][category]["clues"][row]["question"])
+	board.mark_used(category, row)

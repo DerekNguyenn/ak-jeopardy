@@ -3,7 +3,7 @@ extends Window
 @onready var grid: GridContainer = $Background/Grid
 @onready var clue_view: Label = $Background/ClueView
 
-var tiles: Array = []    # tiles[category][row] -> Label
+var tiles: Array = [] # tiles[category][row] -> Label
 
 func build(data: Dictionary) -> void:
 	for child in grid.get_children():
@@ -14,7 +14,7 @@ func build(data: Dictionary) -> void:
 	var categories: Array = data["categories"]
 	grid.columns = categories.size()
 
-	for cat in categories:    # first row: category headers
+	for cat in categories: # first row: category headers
 		grid.add_child(_make_cell(cat["name"]))
 
 	var rows := 0

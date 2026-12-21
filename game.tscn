@@ -1,11 +1,14 @@
 [gd_scene format=3 uid="uid://bibckbx4gme0d"]
 
+[ext_resource type="Script" uid="uid://dnqooc5he0g50" path="res://game.gd" id="1_80nbo"]
+
 [node name="Game" type="HBoxContainer" unique_id=989563628]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_80nbo")
 
 [node name="GridContainer" type="GridContainer" parent="." unique_id=527512839]
 layout_mode = 2
