@@ -1,0 +1,19 @@
+{
+	"title": "Test game",
+	"categories": [
+		{
+			"name": "Category one",
+			"clues": [
+				{ "value": 200, "question": "Clue shown on the board", "answer": "What the host sees" },
+				{ "value": 400, "question": "A harder clue", "answer": "Its answer" }
+			]
+		},
+		{
+			"name": "Category two",
+			"clues": [
+				{ "value": 200, "question": "Another clue", "answer": "Another answer" },
+				{ "value": 400, "question": "One more clue", "answer": "One more answer" }
+			]
+		}
+	]
+}
