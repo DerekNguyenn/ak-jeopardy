@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bibckbx4gme0d"]
+
+[node name="Game" type="HBoxContainer" unique_id=989563628]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=527512839]
+layout_mode = 2
+
+[node name="CurrentClue" type="VBoxContainer" parent="." unique_id=1014770784]
+layout_mode = 2
+
+[node name="AnswerLabel" type="Label" parent="CurrentClue" unique_id=1594054766]
+layout_mode = 2
+
+[node name="QuestionLabel" type="Label" parent="CurrentClue" unique_id=7479421]
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="CurrentClue" unique_id=1564872380]
+layout_mode = 2
+
+[node name="Scoreboard" type="VBoxContainer" parent="." unique_id=150612490]
+layout_mode = 2
