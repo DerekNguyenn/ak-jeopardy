@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cidqctnrkgryy"]
+
+[ext_resource type="Script" uid="uid://d30j64umsga7q" path="res://board.gd" id="1_p0ybc"]
+
+[node name="Board" type="Window" unique_id=880691997]
+oversampling_override = 1.0
+title = "Jeopardy Demo"
+size = Vector2i(1920, 1080)
+content_scale_size = Vector2i(1920, 1080)
+content_scale_aspect = 1
+script = ExtResource("1_p0ybc")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1064084285]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03779173, 0, 1, 1)
+
+[node name="Grid" type="GridContainer" parent="Background" unique_id=1308604506]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ClueView" type="Label" parent="Background" unique_id=1953990286]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Lorem Ipsum"
+horizontal_alignment = 1
